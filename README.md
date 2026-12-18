@@ -1,3 +1,2 @@
-- 👋 Hi, I’m @louchix
-- 👀 I’m interested in DevOps
-- 🌱 I’m currently learning Web FrontEnd/Backend
+- 👋 Hi, I’m @louchix DevOps Engineer
+- 👀 I’m interested in IA/Dev and Automatisation
