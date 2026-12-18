@@ -1,2 +1,2 @@
 - 👋 Hi, I’m @louchix DevOps Engineer
-- 👀 I’m interested in IA/Dev and Automatisation
+- 👀 I’m interested in AI/Agentic Dev and Automatisation
